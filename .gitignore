@@ -1,0 +1,16 @@
+# ARA 2906 — local-first garden organizer: keep personal data out of git
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+coverage/
+dist/
+# Zone maps, seed inventories and household rotas stay local
+zones*.json
+inventory*.json
+private-notes/
+*.local.md
